@@ -1,0 +1,13 @@
+@use 'variables';
+
+.mat-drawer {
+  border-right: 1px solid variables.$tuna;
+  border-radius: 0;
+  padding: 20px 10px;
+  width: 250px;
+}
+
+.mat-drawer-container,
+.mat-drawer {
+  background-color: variables.$woodsmoke;
+}

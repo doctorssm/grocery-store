@@ -1,0 +1,21 @@
+<div class="grocery-container">
+  <app-search-bar (addGroceryItem)="onAddGroceryItem($event)" />
+
+  @if (groceryItems().length > 0) {
+    <app-grocery-items
+      [groceryItems]="groceryItems()"
+      [editingItemId]="editingItemId()"
+      (editGroceryItem)="onEditGroceryItem($event)"
+      (updateGroceryItem)="onUpdateGroceryItem($event)"
+      (deleteGroceryItem)="onDeleteGroceryItem($event)"
+      (increaseQuantity)="onIncreaseQuantity($event)"
+      (decreaseQuantity)="onDecreaseQuantity($event)"
+      (markAsBought)="onMarkAsBought($event)"
+    />
+  } @else {
+    <div class="empty-state">
+      <span class="empty-state-text">Your grocery list is empty</span>
+      <mat-icon class="empty-state-icon">local_grocery_store</mat-icon>
+    </div>
+  }
+</div>

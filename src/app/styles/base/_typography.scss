@@ -1,0 +1,23 @@
+@use 'variables';
+
+// --------------------------------------------------
+// Typography
+// --------------------------------------------------
+
+* {
+  box-sizing: border-box;
+  outline: none;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background-color: variables.$woodsmoke;
+  color: variables.$mischka;
+  font-family: 'Switzer', system-ui, sans-serif;
+  font-size: 14px;
+}

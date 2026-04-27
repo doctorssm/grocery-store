@@ -1,0 +1,27 @@
+.mat-mdc-card {
+  &:hover {
+    .xxx {
+      opacity: 1;
+    }
+  }
+}
+
+// .quantity-controls {
+//   display: none;
+// }
+
+.xxx {
+  opacity: 0;
+
+  &.disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+}
+
+.mat-icon {
+  &.disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+}

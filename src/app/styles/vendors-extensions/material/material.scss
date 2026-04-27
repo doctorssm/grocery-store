@@ -1,0 +1,33 @@
+.mat-mdc-card.mat-mdc-card {
+  background-color: #27272a;
+  border-radius: 12px;
+  padding: 12px;
+  border: 1px solid #52525b;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 12px;
+}
+
+.mat-mdc-input-element.mat-mdc-input-element {
+  background-color: #101012;
+  padding: 8px 12px;
+  height: 45px;
+  border-radius: 12px;
+  border: 1px solid #52525b;
+  outline: none;
+  width: 100%;
+}
+
+.mdc-button--outlined.mdc-button--outlined {
+  height: 45px;
+  border-radius: 12px;
+  border-color: #52525b;
+  cursor: pointer;
+}
+
+.mat-mdc-snackbar-surface.mat-mdc-snackbar-surface.mat-mdc-snackbar-surface {
+  background-color: #198754;
+  border-radius: 12px;
+  color: white;
+}

@@ -13,7 +13,14 @@
     "experimentalDecorators": true,
     "importHelpers": true,
     "target": "ES2022",
-    "module": "preserve"
+    "module": "preserve",
+    "baseUrl": "src",
+    "types": ["jest"],
+    "paths": {
+      "@core/*": ["app/core/*"],
+      "@store/*": ["app/store/*"],
+      "@api/*": ["app/api/*"]
+    }
   },
   "angularCompilerOptions": {
     "enableI18nLegacyMessageIdFormat": false,

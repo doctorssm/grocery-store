@@ -1,0 +1,13 @@
+<div class="flex gap-6 items-center mb-8">
+  <input
+    #newItem
+    matInput
+    type="text"
+    placeholder="Type your grocery name"
+    (keyup.enter)="onAddGroceryItem()"
+  />
+  <button matButton="outlined" (click)="onAddGroceryItem()" [disabled]="!newItem.value">
+    <mat-icon>add</mat-icon>
+    Add
+  </button>
+</div>

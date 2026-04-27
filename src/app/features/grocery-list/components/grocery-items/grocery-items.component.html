@@ -1,0 +1,12 @@
+@for (groceryItem of groceryItems(); track groceryItem.id) {
+  <app-grocery-item
+    [groceryItem]="groceryItem"
+    [editMode]="editingItemId() === groceryItem.id"
+    (editGroceryItem)="onEditGroceryItem($event)"
+    (updateGroceryItem)="onUpdateGroceryItem($event)"
+    (deleteGroceryItem)="onDeleteGroceryItem($event)"
+    (increaseQuantity)="onIncreaseQuantity($event)"
+    (decreaseQuantity)="onDecreaseQuantity($event)"
+    (markAsBought)="onMarkAsBought($event)"
+  />
+}

@@ -1,0 +1,7 @@
+export interface GroceryItem {
+  id: string;
+  name: string;
+  price: number;
+  quantity: number;
+  bought: boolean;
+}

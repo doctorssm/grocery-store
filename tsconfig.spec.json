@@ -4,13 +4,8 @@
   "extends": "./tsconfig.json",
   "compilerOptions": {
     "outDir": "./out-tsc/spec",
-    "types": [
-      "jest"
-    ],
+    "types": ["jest"],
     "esModuleInterop": true
   },
-  "include": [
-    "src/**/*.ts",
-    "setup-jest.ts"
-  ]
+  "include": ["src/**/*.ts", "src/**/*.d.ts", "src/app/api/grocery-items.api.service.ts"]
 }

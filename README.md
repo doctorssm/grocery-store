@@ -1,59 +1,70 @@
-# GroceryStore
+# Grocery Store
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 20.2.1.
+Minimal Angular app for a grocery list with unit tests and linting.
 
-## Development server
+## Prerequisites
 
-To start a local development server, run:
+- Node.js v20.19+ or v22.12+ (recommended LTS)
+- npm 10+
 
-```bash
-ng serve
-```
-
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
-
-## Code scaffolding
-
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+## Setup
 
 ```bash
-ng generate component component-name
+npm install
 ```
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+## Start
+
+- **App only:**
 
 ```bash
-ng generate --help
+npm start
 ```
 
-## Building
-
-To build the project run:
+- **App + Mock API (recommended for local dev):**
 
 ```bash
-ng build
+npm run dev
 ```
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
+- **Mock API only (json-server on :3000):**
 
 ```bash
-ng test
+npm run api
 ```
 
-## Running end-to-end tests
+Open http://localhost:4200
 
-For end-to-end (e2e) testing, run:
+## Tests
 
 ```bash
-ng e2e
+npm test
 ```
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
+## Linting and formatting
 
-## Additional Resources
+- **Check lint:**
 
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+```bash
+npm run lint
+```
+
+- **Fix lint issues:**
+
+```bash
+npm run lint:fix
+```
+
+- **Format with Prettier:**
+
+```bash
+npm run format
+```
+
+## Build
+
+```bash
+npm run build
+```
+
+Build artifacts are output to `dist/`.

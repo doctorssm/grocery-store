@@ -1,0 +1,11 @@
+{
+  "editor.formatOnSave": true,
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "html.format.wrapAttributes": "force-aligned",
+  "html.format.endWithNewline": true,
+  "beautify.language": {
+    "js": [],
+    "css": [],
+    "html": ["htm", "html"]
+  }
+}

@@ -9,14 +9,18 @@ module.exports = {
       'jest-preset-angular',
       {
         tsconfig: '<rootDir>/tsconfig.spec.json',
-        stringifyContentPathRegex: '\\.(html|svg)$'
-      }
-    ]
+        stringifyContentPathRegex: '\\.(html|svg)$',
+      },
+    ],
   },
   transformIgnorePatterns: ['node_modules/(?!.*\\.m?js$)'],
   moduleNameMapper: {
     '^src/(.*)$': '<rootDir>/src/$1',
-    '\\.(css|scss|sass|less)$': 'identity-obj-proxy'
+    '^@core/(.*)$': '<rootDir>/src/app/core/$1',
+    '^@store/(.*)$': '<rootDir>/src/app/store/$1',
+    '^@api/(.*)$': '<rootDir>/src/app/api/$1',
+    '^@angular/material/(.*)$': '<rootDir>/src/test/material-stubs.ts',
+    '\\.(css|scss|sass|less)$': 'identity-obj-proxy',
   },
-  testPathIgnorePatterns: ['/node_modules/', '/dist/']
+  testPathIgnorePatterns: ['/node_modules/', '/dist/'],
 };
